@@ -1,6 +1,6 @@
 # Phố Hội Lantern Coffee
 
-Microsite kể chuyện cuộn parallax 2.5D 4K cho quán cà phê **Phố Hội Lantern Coffee** (Bạch Đằng, Hội An), xây dựng theo quy trình của skill `nano-banana-parallax`.
+Microsite kể chuyện cuộn parallax 2.5D 4K cho quán cà phê **Phố Hội Lantern Coffee** (Bạch Đằng, Hội An).
 
 ## Nội dung 4 cảnh
 1. **Phố đèn lồng ban đêm** - Màn mở đầu với tiêu đề `PHỐ HỘI` kẹp giữa lớp nền phố cổ và mái ngói tiền cảnh.
