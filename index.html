@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Phố Hội Lantern Coffee - Cà phê muối &amp; Ban công đèn lồng Hội An</title>
+    <meta
+      name="description"
+      content="Hành trình đêm Hội An tại Phố Hội Lantern Coffee: từ phố đèn lồng cổ, sông Hoài hoa đăng, quầy cà phê muối đánh tay đến ban công tầng hai nhìn xuống mái ngói phố cổ."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="stage-loader" class="stage-loader" role="status" aria-live="polite">
+      <div class="loader-inner">
+        <span class="loader-mark">Phố Hội</span>
+        <span class="loader-line" aria-hidden="true"></span>
+      </div>
+    </div>
+
+    <!-- Minimal transparent corner header: completely hidden & inert at p = 0 -->
+    <header id="corner-header" class="corner-header" inert>
+      <a href="#top" id="brand-top-link" class="brand-wordmark" aria-label="Quay về đầu trang Phố Hội">
+        Phố Hội
+      </a>
+      <div class="header-actions">
+        <button type="button" class="btn btn-ghost" data-open-dialog="dialog-menu">
+          Thực đơn
+        </button>
+        <button type="button" class="btn btn-gold" data-open-dialog="dialog-reserve">
+          Đặt bàn
+        </button>
+      </div>
+    </header>
+
+    <!-- Fixed full-viewport 2.5D parallax stage -->
+    <main id="parallax-stage" class="stage" aria-label="Câu chuyện Phố Hội Lantern Coffee">
+      <div class="canvas-cover" id="canvas-cover">
+        <!-- SCENE 1: Phố đèn lồng ban đêm (Opening Cover) -->
+        <section class="scene" id="scene-1" aria-label="Phố đèn lồng Hội An ban đêm">
+          <img
+            id="s1-scene"
+            class="layer layer-scene"
+            src="assets/layers/s1-scene-3840.webp"
+            alt="Phố cổ Hội An ban đêm với dãy nhà tường vàng và đèn lồng lụa rực sáng"
+            fetchpriority="high"
+          />
+
+          <!-- Monumental Z-Sandwiched Cover Title: sits behind s1-mid & s1-near, in front of s1-scene -->
+          <div id="cover-title-wrap" class="cover-title-wrap" aria-hidden="false">
+            <h1 id="cover-title" class="cover-title">PHỐ HỘI</h1>
+          </div>
+
+          <img
+            id="s1-mid"
+            class="layer layer-mid"
+            src="assets/layers/s1-mid-3840.webp"
+            alt=""
+            aria-hidden="true"
+            fetchpriority="high"
+          />
+          <img
+            id="s1-near"
+            class="layer layer-near"
+            src="assets/layers/s1-near-3840.webp"
+            alt=""
+            aria-hidden="true"
+            fetchpriority="high"
+          />
+        </section>
+
+        <!-- SCENE 2: Sông Hoài & Thuyền thả hoa đăng -->
+        <section class="scene" id="scene-2" aria-label="Sông Hoài với thuyền thả hoa đăng">
+          <img
+            id="s2-scene"
+            class="layer layer-scene"
+            src="assets/layers/s2-scene-3840.webp"
+            alt="Sông Hoài ban đêm phản chiếu ánh đèn lồng phố cổ và những chiếc hoa đăng giấy trôi trên mặt nước"
+          />
+          <img
+            id="s2-mid"
+            class="layer layer-mid"
+            src="assets/layers/s2-mid-3840.webp"
+            alt=""
+            aria-hidden="true"
+          />
+          <img
+            id="s2-near"
+            class="layer layer-near"
+            src="assets/layers/s2-near-3840.webp"
+            alt=""
+            aria-hidden="true"
+          />
+        </section>
+
+        <!-- SCENE 3: Quầy pha cà phê muối -->
+        <section class="scene" id="scene-3" aria-label="Quầy pha cà phê muối">
+          <img
+            id="s3-scene"
+            class="layer layer-scene"
+            src="assets/layers/s3-scene-3840.webp"
+            alt="Quầy gỗ mít cổ ấm ánh đèn vàng với phin nhôm nhỏ giọt ly cà phê muối đánh tay"
+          />
+          <img
+            id="s3-mid"
+            class="layer layer-mid"
+            src="assets/layers/s3-mid-3840.webp"
+            alt=""
+            aria-hidden="true"
+          />
+          <img
+            id="s3-near"
+            class="layer layer-near"
+            src="assets/layers/s3-near-3840.webp"
+            alt=""
+            aria-hidden="true"
+          />
+        </section>
+
+        <!-- SCENE 4: Ban công quán nhìn ra phố cổ (Finale) -->
+        <section class="scene" id="scene-4" aria-label="Ban công quán Phố Hội nhìn xuống mái ngói phố cổ">
+          <img
+            id="s4-scene"
+            class="layer layer-scene"
+            src="assets/layers/s4-scene-3840.webp"
+            alt="Góc nhìn từ ban công tầng hai ra những mái ngói âm dương và dãy đèn lồng Hội An về đêm"
+          />
+          <img
+            id="s4-mid"
+            class="layer layer-mid"
+            src="assets/layers/s4-mid-3840.webp"
+            alt=""
+            aria-hidden="true"
+          />
+          <img
+            id="s4-near"
+            class="layer layer-near"
+            src="assets/layers/s4-near-3840.webp"
+            alt=""
+            aria-hidden="true"
+          />
+        </section>
+
+        <!-- PHYSICAL ONE-WAY TRANSITION WIPES -->
+        <img
+          id="w1-pillar"
+          class="layer layer-wipe"
+          src="assets/layers/w1-pillar-3840.webp"
+          alt=""
+          aria-hidden="true"
+        />
+        <img
+          id="w2-door-left"
+          class="layer layer-wipe"
+          src="assets/layers/w2-door-left-3840.webp"
+          alt=""
+          aria-hidden="true"
+        />
+        <img
+          id="w2-door-right"
+          class="layer layer-wipe"
+          src="assets/layers/w2-door-right-3840.webp"
+          alt=""
+          aria-hidden="true"
+        />
+        <img
+          id="w3-beam"
+          class="layer layer-wipe"
+          src="assets/layers/w3-beam-3840.webp"
+          alt=""
+          aria-hidden="true"
+        />
+      </div>
+
+      <!-- STORY COPY BEATS (Viewport-framed in verified calm dark pockets) -->
+      <div class="copy-layer">
+        <article id="beat-1" class="beat beat-left" aria-hidden="true">
+          <h2 class="beat-heading">Đêm xuống, phố cổ lên đèn</h2>
+          <p class="beat-body">
+            Nép mình bên dãy nhà tường vàng cổ kính, Phố Hội mở cửa mỗi chiều tối để bạn dừng chân thưởng thức một ly cà phê ấm giữa ánh đèn lồng.
+          </p>
+        </article>
+
+        <article id="beat-2" class="beat beat-left" aria-hidden="true">
+          <h2 class="beat-heading">Ánh hoa đăng trôi trên sông Hoài</h2>
+          <p class="beat-body">
+            Chỉ cách bến thuyền vài bước chân, hương cà phê rang mộc hòa cùng gió sông mát lành và ánh nến hoa đăng dập dềnh theo con nước.
+          </p>
+        </article>
+
+        <article id="beat-3" class="beat beat-right" aria-hidden="true">
+          <h2 class="beat-heading">Cà phê muối đánh tay từng mẻ</h2>
+          <p class="beat-body">
+            Cà phê phin pha chậm quyện lớp kem muối biển mặn nhẹ, béo mịn và giữ trọn hậu vị ngọt thanh nơi đầu lưỡi.
+          </p>
+        </article>
+
+        <article id="beat-4" class="beat beat-finale" aria-hidden="true">
+          <h2 class="beat-heading beat-heading-finale">Giữ một góc ban công nhìn phố</h2>
+          <p class="beat-body beat-body-finale">
+            Bàn gỗ tầng hai hướng thẳng ra mái ngói âm dương và dãy đèn lồng luôn sẵn sàng mỗi tối. Đặt chỗ trước để chọn góc ngồi thoáng gió nhất.
+          </p>
+          <div class="finale-actions">
+            <button type="button" class="btn btn-gold btn-lg" data-open-dialog="dialog-reserve">
+              Đặt bàn ngay
+            </button>
+            <button type="button" class="btn btn-ghost btn-lg" data-open-dialog="dialog-menu">
+              Xem thực đơn
+            </button>
+          </div>
+          <p class="finale-meta">xx Bạch Đằng, Hội An · Mở cửa 16:00 - 23:30 hằng ngày</p>
+        </article>
+      </div>
+    </main>
+
+    <!-- Scroll track driving pure progress p in [0..1] -->
+    <div id="top" class="scroll-spacer" aria-hidden="true"></div>
+
+    <!-- NATIVE DIALOG: Đặt bàn -->
+    <dialog id="dialog-reserve" class="lantern-dialog" aria-labelledby="reserve-title">
+      <div class="dialog-surface">
+        <div class="dialog-header">
+          <h2 id="reserve-title" class="dialog-title">Đặt bàn tại Phố Hội</h2>
+          <button type="button" class="dialog-close" data-close-dialog aria-label="Đóng hộp thoại">
+            ✕
+          </button>
+        </div>
+
+        <form id="reserve-form" class="reserve-form">
+          <p class="dialog-lead">
+            Giữ chỗ trước cho buổi tối tại 84 Bạch Đằng, Phường Minh An, Hội An. Quán giữ bàn trong vòng 20 phút kể từ giờ hẹn.
+          </p>
+
+          <div class="form-grid">
+            <label class="field">
+              <span class="field-label">Họ và tên</span>
+              <input type="text" name="name" required placeholder="Nguyễn Văn A" autocomplete="name" />
+            </label>
+
+            <label class="field">
+              <span class="field-label">Số điện thoại</span>
+              <input type="tel" name="phone" required placeholder="0905 123 456" autocomplete="tel" />
+            </label>
+
+            <label class="field">
+              <span class="field-label">Ngày ghé quán</span>
+              <input type="date" name="date" id="reserve-date" required />
+            </label>
+
+            <label class="field">
+              <span class="field-label">Khung giờ</span>
+              <select name="time" required>
+                <option value="17:30">17:30 - Hoàng hôn lên đèn</option>
+                <option value="19:00" selected>19:00 - Phố cổ rực sáng</option>
+                <option value="20:30">20:30 - Gió sông Hoài</option>
+                <option value="21:45">21:45 - Đêm muộn</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span class="field-label">Số lượng khách</span>
+              <select name="guests" required>
+                <option value="2 khách" selected>2 khách</option>
+                <option value="3 - 4 khách">3 - 4 khách</option>
+                <option value="5 - 6 khách">5 - 6 khách</option>
+                <option value="Nhóm trên 6 khách">Nhóm trên 6 khách</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span class="field-label">Khu vực ưu tiên</span>
+              <select name="seating" required>
+                <option value="Ban công tầng hai nhìn phố đèn lồng" selected>
+                  Ban công tầng hai nhìn phố đèn lồng
+                </option>
+                <option value="Góc cửa sổ hướng sông Hoài">Góc cửa sổ hướng sông Hoài</option>
+                <option value="Quầy gỗ pha cà phê muối tầng trệt">
+                  Quầy gỗ pha cà phê muối tầng trệt
+                </option>
+              </select>
+            </label>
+          </div>
+
+          <label class="field">
+            <span class="field-label">Ghi chú thêm (không bắt buộc)</span>
+            <input
+              type="text"
+              name="note"
+              placeholder="Ví dụ: ít ngọt, cần ghế trẻ em, mừng sinh nhật..."
+            />
+          </label>
+
+          <div class="dialog-footer">
+            <button type="button" class="btn btn-ghost" data-close-dialog>Để sau</button>
+            <button type="submit" class="btn btn-gold">Xác nhận đặt bàn</button>
+          </div>
+        </form>
+
+        <div id="reserve-success" class="reserve-success" hidden>
+          <p class="success-badge">Đã giữ bàn thành công</p>
+          <p class="success-summary" id="reserve-summary"></p>
+          <p class="success-meta">
+            Nếu cần thay đổi giờ đến, bạn có thể gọi trực tiếp quầy lễ tân qua số 0235 3861 984.
+          </p>
+          <div class="dialog-footer">
+            <button type="button" class="btn btn-ghost" id="reserve-another">Đặt lịch khác</button>
+            <button type="button" class="btn btn-gold" data-close-dialog>Hoàn tất</button>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- NATIVE DIALOG: Thực đơn -->
+    <dialog id="dialog-menu" class="lantern-dialog" aria-labelledby="menu-title">
+      <div class="dialog-surface">
+        <div class="dialog-header">
+          <h2 id="menu-title" class="dialog-title">Thực đơn Phố Hội</h2>
+          <button type="button" class="dialog-close" data-close-dialog aria-label="Đóng hộp thoại">
+            ✕
+          </button>
+        </div>
+
+        <p class="dialog-lead">
+          Cà phê Robusta rang mộc Đắk Lắk pha phin nhôm truyền thống, kem muối đánh tay mới mỗi buổi chiều và các món trà thảo mộc Hội An.
+        </p>
+
+        <div class="menu-sections">
+          <section class="menu-group">
+            <h3 class="menu-group-title">Cà phê phin &amp; Kem muối</h3>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div>
+                  <p class="menu-name">Cà phê muối Phố Hội</p>
+                  <p class="menu-desc">Phin rang mộc, kem tươi đánh muối biển Cửa Đại, đá già</p>
+                </div>
+                <span class="menu-price">48.000đ</span>
+              </li>
+              <li class="menu-item">
+                <div>
+                  <p class="menu-name">Cà phê phin sữa đặc cổ điển</p>
+                  <p class="menu-desc">Đậm vị ca cao rang, pha nóng hoặc dùng với đá</p>
+                </div>
+                <span class="menu-price">42.000đ</span>
+              </li>
+              <li class="menu-item">
+                <div>
+                  <p class="menu-name">Bạc xỉu kem dừa nướng</p>
+                  <p class="menu-desc">Sữa tươi béo nhẹ, cốt dừa nướng thơm và một shot phin</p>
+                </div>
+                <span class="menu-price">52.000đ</span>
+              </li>
+              <li class="menu-item">
+                <div>
+                  <p class="menu-name">Cà phê trứng đánh tay</p>
+                  <p class="menu-desc">Lớp kem trứng mật ong ấm mịn phủ trên cà phê phin nóng</p>
+                </div>
+                <span class="menu-price">55.000đ</span>
+              </li>
+            </ul>
+          </section>
+
+          <section class="menu-group">
+            <h3 class="menu-group-title">Trà thảo mộc &amp; Bánh phố cổ</h3>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div>
+                  <p class="menu-name">Trà Mót sả chanh mật ong</p>
+                  <p class="menu-desc">Thảo mộc nấu chậm cùng chanh tươi, sả và lá sen thơm dịu</p>
+                </div>
+                <span class="menu-price">45.000đ</span>
+              </li>
+              <li class="menu-item">
+                <div>
+                  <p class="menu-name">Trà hoa cúc cam thảo</p>
+                  <p class="menu-desc">Ấm bụng, ngọt thanh tự nhiên, hợp ngồi ban công đón gió đêm</p>
+                </div>
+                <span class="menu-price">42.000đ</span>
+              </li>
+              <li class="menu-item">
+                <div>
+                  <p class="menu-name">Bánh đậu xanh nướng Hội An</p>
+                  <p class="menu-desc">Nhân thịt mỡ đường cổ truyền, nướng nóng giòn vỏ bùi nhân</p>
+                </div>
+                <span class="menu-price">35.000đ</span>
+              </li>
+              <li class="menu-item">
+                <div>
+                  <p class="menu-name">Bánh dừa nướng &amp; mè rang</p>
+                  <p class="menu-desc">Thơm bùi dừa Quảng Nam, rất hợp dùng kèm cà phê muối</p>
+                </div>
+                <span class="menu-price">32.000đ</span>
+              </li>
+            </ul>
+          </section>
+        </div>
+
+        <div class="dialog-footer">
+          <button type="button" class="btn btn-ghost" data-close-dialog>Đóng</button>
+          <button type="button" class="btn btn-gold" id="menu-to-reserve">Đặt bàn ngay</button>
+        </div>
+      </div>
+    </dialog>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,7 @@
+node_modules/
+work/
+qa-captures/
+.env
+.env.*
+.DS_Store
+Thumbs.db
